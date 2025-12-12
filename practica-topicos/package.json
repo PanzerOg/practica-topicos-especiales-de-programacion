@@ -1,0 +1,29 @@
+{
+  "name": "practica-topicos",
+  "version": "1.0.0",
+  "description": "practica de API REST",
+  "main": "index.js",
+  "scripts": {
+    "test": "testprueba",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PanzerOg/practica-topicos-especiales-de-programacion.git"
+  },
+  "keywords": [
+    "apitopicos"
+  ],
+  "author": "jose alejandro",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PanzerOg/practica-topicos-especiales-de-programacion/issues"
+  },
+  "homepage": "https://github.com/PanzerOg/practica-topicos-especiales-de-programacion#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1"
+  }
+}
